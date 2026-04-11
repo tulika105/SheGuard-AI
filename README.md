@@ -1,4 +1,4 @@
-# SheGuard-An AI Powered Personal Safety Advisor
+# SheGuard-An AI Powered Personal Safety Advisor for Women
 <img width="978" height="976" alt="SheGuard_flowchart" src="https://github.com/user-attachments/assets/05b858c5-a252-46b3-8c64-65fba2384a4b" />
 
 SheGuard is an AI-powered personal safety advisor created to offer customized safety recommendations for women across various age groups. The system uses the state-of-the-art model to evaluate user-submitted safety scenarios and delivers personalized safety advice, self-defense techniques, and relevant resources, such as YouTube videos. Designed to serve a wide range of users, from toddlers to adults, SheGuard empowers individuals with practical guidance to address real-life safety concerns. Deployed on Hugging Face Spaces using Gradio, SheGuard integrates Chain-of-Thought reasoning for transparent results while filtering resources based on age, offering a comprehensive approach to managing situational safety challenges.
