@@ -3,11 +3,11 @@
 
 ---
 
-# 🎯 Objective
+## 🎯 Objective
 SheGuard is an AI-powered personal safety advisor designed to deliver personalized, scenario-based safety recommendations for women across different age groups. It leverages a state-of-the-art model to analyze real-life situations and provide actionable safety guidance, self-defense techniques, and relevant YouTube videos.
 
 ---
-# ✨ Key Features
+## ✨ Key Features
 
 - **Scenario Understanding:** Evaluates user-submitted safety situations using advanced LLMs  
 - **Personalized Guidance:** Generates tailored safety advice and self-defense strategies  
@@ -19,11 +19,11 @@ SheGuard is an AI-powered personal safety advisor designed to deliver personaliz
 
 ---
 
-# 🔗 Live Demo: https://huggingface.co/spaces/Tulika2000/SheGuard-AI
+## 🔗 Live Demo: https://huggingface.co/spaces/Tulika2000/SheGuard-AI
 
 ---
 
-# 🛠️ Tech Stack
+## 🛠️ Tech Stack
 - **LLM & Inference:** Groq API (Llama models)  
 - **Framework:** LangChain  
 - **Frontend:** Gradio  
@@ -40,4 +40,4 @@ SheGuard is an AI-powered personal safety advisor designed to deliver personaliz
 
 ---
 
-# 📖 For more insights, read the full article here: https://app.readytensor.ai/publications/sheguard-an-ai-powered-personal-safety-advisor-for-women-of-all-ages-nIHwyQJQ7bIR
+## 📖 For more insights, read the full article here: https://app.readytensor.ai/publications/sheguard-an-ai-powered-personal-safety-advisor-for-women-of-all-ages-nIHwyQJQ7bIR
