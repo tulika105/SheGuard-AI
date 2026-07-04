@@ -23,7 +23,7 @@ if not GROQ_API_KEY or not YOUTUBE_API_KEY:
     raise ValueError("❌ API keys are missing! Please add them in Hugging Face Secrets.")
 
 # Initialize the Groq model
-llm = ChatGroq(model="llama-3.3-70b-versatile", api_key=GROQ_API_KEY)
+llm = ChatGroq(model="openai/gpt-oss-120b", api_key=GROQ_API_KEY)
 
 # Updated Prompt Template
 prompt_template = PromptTemplate(
