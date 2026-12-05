@@ -40,4 +40,3 @@ SheGuard is an AI-powered personal safety advisor designed to deliver personaliz
 
 ---
 
-## 📖 For more insights, read the full article here: https://app.readytensor.ai/publications/sheguard-an-ai-powered-personal-safety-advisor-for-women-of-all-ages-nIHwyQJQ7bIR
