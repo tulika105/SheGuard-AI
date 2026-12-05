@@ -24,7 +24,7 @@ SheGuard is an AI-powered personal safety advisor designed to deliver personaliz
 ---
 
 ## 🛠️ Tech Stack
-- **LLM & Inference:** Groq API (Llama models)  
+- **LLM & Inference:** Groq API 
 - **Framework:** LangChain  
 - **Frontend:** Gradio  
 - **Deployment:** Hugging Face Spaces  
